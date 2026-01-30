@@ -59,7 +59,7 @@ namespace ets2_la_plugin
                 }
                 else
                 {
-                    return NULL;
+                    return 0;
                 }
             }
 
@@ -84,7 +84,7 @@ namespace ets2_la_plugin
                 }
             }
 
-            return NULL;
+            return 0;
         }
     };
 }

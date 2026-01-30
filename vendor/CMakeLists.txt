@@ -1,2 +1,7 @@
 add_subdirectory(fmt)
-add_subdirectory(minhook)
+add_subdirectory(subhook)
+
+# minhook is Windows-only
+if(WIN32)
+    add_subdirectory(minhook)
+endif()
